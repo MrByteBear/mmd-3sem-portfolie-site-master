@@ -1,0 +1,8 @@
+---
+import Moon from "@lucide/astro/icons/moon";
+import Sun from "@lucide/astro/icons/sun";
+---
+<span id="theme-icon" data-theme="light" class="text-gray-200">
+  <Sun class="hidden in-data-[theme=dark]:block" />
+  <Moon class="block in-data-[theme=dark]:hidden" />
+</span>

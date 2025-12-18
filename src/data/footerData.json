@@ -1,0 +1,50 @@
+{
+  "da": {
+    "title": "Kontaktoplysninger",
+    "name": "Bjørn Sanboli",
+    "contact_info": [
+      {
+        "href": "mailto:bjornsanboli@gmail.com",
+        "text": "bjornsanboli@gmail.com"
+      },
+      {
+        "href": "tel:+4542600613",
+        "text": "+45 42 60 06 13"
+      }
+    ],
+    "socials_info": [
+      {
+        "aria_label": "Gå til min Github side (åbner i ny fane)",
+        "href": "https://github.com/MrByteBear"
+      },
+      {
+        "aria_label": "Gå til min LinkednIn side (åbner i ny fane)",
+        "href": "https://www.linkedin.com/in/bj%C3%B8rn-sanboli-74b1612b6/"
+      }
+    ]
+  },
+  "en": {
+    "title": "Contact Information",
+    "name": "Bjoern Sanboli",
+    "contact_info": [
+      {
+        "href": "mailto:bjornsanboli@gmail.com",
+        "text": "bjornsanboli@gmail.com"
+      },
+      {
+        "href": "tel:+4542600613",
+        "text": "+45 42 60 06 13"
+      }
+    ],
+    "socials_info": [
+      {
+        "aria_label": "Go to my Github page (opens in new tab)",
+        "href": "https://github.com/MrByteBear"
+      },
+      {
+        "aria_label": "Go to my LinkedIn page (opens in new tab)",
+        "href": "https://www.linkedin.com/in/bj%C3%B8rn-sanboli-74b1612b6/"
+      }
+    ]
+  }
+}

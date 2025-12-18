@@ -1,0 +1,64 @@
+---
+import Image from "astro/components/Image.astro";
+
+import bjornDev from "@assets/img/BjornNoBGcrop.png";
+
+---
+
+<section id="profil" class="my-16 mx-2 rounded-lg scroll-mt-12">
+  <article
+    id="om_mig"
+    class="grid md:grid-cols-5  py-12 lg:py-16 space-x-16 gap-20"
+  >
+    <div class="w-full sm:max-w-2xl md:col-span-3 space-y-6">
+      <h3
+        class="text-3xl lg:text-4xl font-bold font-display text-text dark:text-green-500"
+      >
+        Hvem er jeg?
+      </h3>
+      <div class="space-y-4 text-text leading-relaxed text-lg">
+        <p>
+          Mit navn er <span
+            class="font-bold dark:text-green-500 dark:font-semibold"
+            >Bjørn Sanboli</span
+          > og jeg er en 29 årig kommende webudvikler under uddannelse, der brænder
+          for at kombinere tekniske løsninger med kreativt design.
+        </p>
+        <p>
+          Jeg studerer i øjeblikket Multimediedesign på Erhvervsakademi
+          København, hvor jeg nuværende har valgfaget Frontend, hvor jeg
+          arbejder med HTML, CSS, JavaScript, herunder Astro og React i form af
+          NextJS.
+        </p>
+        <p>
+          Jeg er meget engageret for at udvikle brugervenlige og responsive
+          digitale løsninger, fordi jeg mener, at applikationer skal kunne
+          tilgås og bruges af alle, uanset erfaring eller device.
+        </p>
+        <p>
+          I min fritid kaster jeg mig gerne ud i nye udfordringer for at udvide
+          mine kompetencer inden for programmeringssprog og frameworks, som også
+          er en af mine store interesser. Rejsen gennem min uddannelse
+          inspirerer mig dagligt, og jeg ser frem med stor entusiasme til de
+          muligheder der venter for mig som fremtidig webudvikler.
+        </p>
+      </div>
+    </div>
+    <div class="md:col-span-2 hidden md:flex justify-center items-center group">
+      <div class="relative w-96 h-96 xl:w-96 xl:h-96">
+         
+          
+        <Image
+          loading="eager"
+          alt="Billede af Bjørn Sanboli"
+          src={bjornDev}
+          width={400}
+          height={400}
+          class="w-full h-full object-contain opacity-95 brightness-95 rounded-full ring-2 ring-green-500 shadow-[inset_0_0_20px_rgba(61, 255, 139, 0.74)] drop-shadow-lg drop-shadow-green-500/40 bg-indigo-100/90 dark:bg-indigo-100/90"
+        />
+          </div>
+      </div>
+        
+    </div>
+  </article>
+</section>

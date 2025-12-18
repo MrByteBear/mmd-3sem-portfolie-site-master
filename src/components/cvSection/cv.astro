@@ -1,0 +1,30 @@
+---
+const { lang = "da" } = Astro.props;
+import SkillDisplay from "./skillDisplay.astro";
+---
+
+<section id="skills" class="scroll-mt-12">
+  <h2 class="text-3xl lg:text-4xl font-bold font-display text-text mb-6">Mine kompetencer</h2>
+
+  <article id="kompetencer_article" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-0 sm:gap-6">
+  
+    <SkillDisplay title="HTML" level={4} />
+ 
+  
+    <SkillDisplay title="CSS" level={4} />
+ 
+
+    <SkillDisplay title="JavaScript" level={3} />
+
+
+    <SkillDisplay title="Astro" level={4} />
+ 
+  
+    <SkillDisplay title="React/NextJs" level={3} />
+
+    <SkillDisplay title="UI/UX Design" level={4} />
+  
+</article>
+
+
+</section>

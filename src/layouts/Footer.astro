@@ -1,0 +1,52 @@
+---
+import { Image } from "astro:assets";
+import Logo from "@assets/svg/logo.svg";
+import bjornDev from "@assets/img/BjornNoBGcrop.png";
+import bjornDoodle from "@assets/img/bjorndoodle.webp";
+import footerData from "@data/footerData.json";
+
+const { lang = "da" } = Astro.props;
+/*
+  - Dynamically access the appropriate language dataset from footerData using bracket notation.
+  - footerData[lang]: Uses computed property access to retrieve the object corresponding to the current locale
+  - 'as keyof typeof footerData': Type assertion that narrows the lang parameter to only valid keys of footerData ("da" | "en")
+  - || footerData.da: Logical OR operator provides a fallback to Danish data if the specified locale is undefined or invalid
+ */
+const data = footerData[lang as keyof typeof footerData] || footerData.da;
+---
+
+<footer class="relative grid grid-cols-2 md:grid-cols-[auto_auto] md:justify-start gap-0 md:gap-8 place-items-center px-6 py-12 bg-linear-to-r from-gray-800 to-indigo-950/90 text-green-100 overflow-hidden">
+      <Logo class="absolute -top-15 -right-10 text-indigo-500/8 dark:text-indigo-700/5 hidden md:block md:w-[32rem] md:h-[32rem] lg:w-[48rem] lg:h-[48rem]"></Logo>
+      <div class="relative group">
+          <div class="absolute inset-0 bg-linear-to-br from-primary to-secondary rounded-full blur-xl opacity-10"></div>
+          <div class="w-56 h-56">
+        <Image
+          loading="eager"
+          alt="Billede af Bjørn Sanboli"
+          src={bjornDoodle}
+          width={200}
+          height={200}
+          class="w-full h-full object-contain  shadow-[inset_0_0_20px_rgba(61, 255, 139, 0.74)] drop-shadow-lg drop-shadow-green-500/40"
+        />
+      </div>
+      </div>
+    <div class="footerContactBox flex_col  align-center">
+      <h4 class="font-display text-lg md:text-xl text-green-500">{data.title}</h4>
+      <address class="text-base md:text-lg not-italic">
+        <div class=" flex flex-col">
+          <p >{data.name}</p>
+          {data.contact_info.map((data) => (
+            <a class="hover:text-green-500" href={data.href}>{data.text}</a>
+          ))}
+        </div>
+         
+        <div class="socialMedia flex_row_spaceAround">
+       
+          <a class="flex hover:text-green-500"aria-label={data.socials_info[1].aria_label} href={data.socials_info[1].href} target="_blank" rel="noopener noreferrer">
+             Min Linkedin
+          </a>
+        </div>
+      </address>
+    </div>
+ 
+</footer>

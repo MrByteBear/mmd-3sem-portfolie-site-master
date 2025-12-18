@@ -1,0 +1,35 @@
+---
+import OpgaveList from "@components/opgaver/opgaveList.astro";
+import Cv from "@components/cvSection/cv.astro";
+
+import Profil from "@components/profilSection/profil.astro";
+import Hero from "@components/heroSection/hero.astro";
+import Kontakt from "@components/kontakt/kontakt.astro";
+
+
+
+let lang = "da";
+if (typeof window !== "undefined") {
+  lang = localStorage.getItem('lang') || "da";
+}
+
+// Layout
+import Main from "@layouts/Main.astro";
+
+import CircleAlert from "@lucide/astro/icons/circle-alert";
+
+
+---
+
+<Main lang={lang} title="Bjorn Sanboli">
+   
+<Hero></Hero>
+ <Profil></Profil> 
+<Cv></Cv>
+
+<OpgaveList lang={lang} ></OpgaveList>
+<Kontakt></Kontakt>
+
+	
+</Main>
+

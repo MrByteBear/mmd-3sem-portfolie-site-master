@@ -1,0 +1,112 @@
+{
+  "da": {
+    "opgaver": [
+      {
+        "id": "1",
+        "title": "Simple shop",
+        "description": "Projekt i NextJs - opbygget erfaring med React framework, styling med Tailwind CSS, samt håndtering af API kald.",
+        "tags": [
+          "NextJS",
+          "React",
+          "Tailwind CSS",
+          "API"
+          
+        ],
+        "img": "SimpleShop.png",
+        "link": "https://mmd-3sem-simple-shop-master.vercel.app/"
+      },
+      {
+        "id": "2",
+        "title": "To Do App",
+        "description": "To Do applikation med fokus på Javascript funktionaliteter og Model View Controller struktur, samt local storage",
+        "tags": [
+          "JavaScript",
+          "Local Storage"
+        ],
+        "img": "ToDoApp.png",
+        "link": "https://mrbytebear.github.io/exercises/TodoApp/todoapp.html"
+      },
+      {
+        "id": "3",
+        "title": "UI Design",
+        "description": "Kompleks CSS styling og responsivt UI design, samt arbejde i en komponent baseret tilgang med dynamisk indhold",
+        "tags": [
+          "Astro",
+          "CSS",
+          "Dynamisk indhold",
+          "UI-design"
+        ],
+        "img": "figmadesign.png",
+        "link": "https://neon-meringue-d8e3d8.netlify.app/"
+      },
+      {
+        "id": "4",
+        "title": "JavaScript Spil",
+        "description": "Kreativt Javascript spil med vector grafik lavet i Adobe Illustrator og komplekse CSS animationer. ",
+        "tags": [
+          "Game Design",
+          "JavaScript",
+          "CSS animation",
+          "Vector illustrationer"
+        ],
+        "img": "tema4_game.png",
+        "link": "https://bytebear.org/kea/04_animation/website/spil.html"
+      }
+    ]
+  },
+  "en": {
+    "opgaver": [
+      {
+        "id": "1",
+        "title": "Simple shop",
+        "description": "Project in Nextjs - building experience with React frameworks, styling in Tailwind CSS, plus handling of API calls.",
+        "tags": [
+          "NextJS",
+          "React",
+          "Tailwind CSS",
+          "API"
+          
+        ],
+        "img": "SimpleShop.png",
+        "link": "https://mmd-3sem-simple-shop-master.vercel.app/"
+      },
+      {
+        "id": "2",
+        "title": "To do app",
+        "description": "Complex To-Do application, with focus on Javascript functionality in a Model View Controller structure, and local storage",
+        "tags": [
+          "JavaScript",
+          "Local Storage"
+        ],
+         "img": "ToDoApp.png",
+        "link": "https://mrbytebear.github.io/exercises/TodoApp/todoapp.html"
+      },
+      {
+        "id": "3",
+        "title": "UI Design",
+        "description": "Complex CSS styling and responsive UI design, working with component based application and dynamic content",
+        "tags": [
+          "Astro",
+          "CSS",
+          "Dynamic content",
+          "UI-design"
+        ],
+        "img": "figmadesign.png",
+        "link": "https://neon-meringue-d8e3d8.netlify.app/"
+      },
+      {
+        "id": "4",
+        "title": "JavaScript Game",
+        "description": "Creative Javascript game with vector graphics made in Adobe Illustrator, and complex CSS animations.",
+        "tags": [
+          "Game Design",
+          "JavaScript",
+          "CSS animation",
+          "Vector illustrations"
+        ],
+        "img": "tema4_game.png",
+        "link": "https://bytebear.org/kea/04_animation/website/spil.html"
+      }
+    ]
+  }
+}

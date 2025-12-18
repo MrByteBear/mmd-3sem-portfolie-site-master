@@ -1,0 +1,44 @@
+---
+import ThemeIcon from "./ThemeIcon.astro";
+---
+
+<div class="flex gap-2 items-center">
+  <ThemeIcon />
+  <label class="relative h-8 w-16">
+    <input type="checkbox" id="theme-toggle" class="peer h-0 w-0 opacity-0 group" />
+    <div class="absolute inset-0 cursor-pointer rounded-full bg-slate-700 transition-colors duration-500 ease-linear peer-checked:bg-green-500 hover:outline-green-200 hover:outline-2"></div>
+    <span id="toggle-knob" class="cursor-pointer absolute top-1/2 left-1/8 aspect-square w-5 -translate-y-1/2 rounded-full bg-green-500 peer-checked:bg-white transition-all ease-in-out duration-300 "></span>
+  </label>
+</div>
+
+<script>
+  function setTheme(theme: string) {
+    document.documentElement.setAttribute("data-theme", theme);
+    localStorage.setItem("theme", theme);
+    
+    const icon = document.getElementById("theme-icon");
+    if (icon) {
+      icon.setAttribute("data-theme", theme);
+    }
+  }
+
+  const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+  const savedTheme = localStorage.getItem("theme");
+  const theme = savedTheme || (prefersDark ? "dark" : "light");
+  
+  setTheme(theme);
+
+  const toggle = document.getElementById("theme-toggle") as HTMLInputElement;
+  const knob = document.getElementById("toggle-knob");
+  
+  if (toggle && knob) {
+    toggle.checked = theme === "dark";
+    knob.classList.toggle("translate-x-7", theme === "dark");
+    
+    toggle.addEventListener("change", () => {
+      const newTheme = toggle.checked ? "dark" : "light";
+      setTheme(newTheme);
+      knob.classList.toggle("translate-x-7", newTheme === "dark");
+    });
+  }
+</script>

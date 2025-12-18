@@ -1,0 +1,25 @@
+---
+import Logo from "@assets/svg/logo.svg";
+import ThemeSwitch from "@components/elements/theme-switcher/ThemeSwitch.astro";
+---
+
+<header>
+  
+  <div class="bg-gray-800  px-2 sm:px-6 py-2">
+    
+    
+    <div class="grid grid-cols-[1fr_1fr]">
+      <div class="flex gap-1">
+         <a href="/index.html">
+        <Logo class="text-green-500 h-10 w-10 sm:h-14 sm:w-14" />
+      </a>
+          <h1  class=" text-green-500 font-display  text-lg  sm:text-2xl items-center self-center pl-2" >Bjørn Sanboli</h1>
+      </div>
+      <div class="flex items-center gap-4 justify-self-end justify-end place-items-end">
+        <ThemeSwitch/>
+        <slot name="lang-switch"/>
+      </div>
+    </div>
+  </div>
+  <slot />
+</header>
